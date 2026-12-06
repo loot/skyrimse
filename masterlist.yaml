@@ -7440,6 +7440,19 @@ plugins:
       - <<: *patch3rdParty_RPC
         condition: 'active("Requiem.esp") and not active("Requiem - Vilja.esp")'
 
+  - name: 'FA01RedcapFollower.esp'
+    url:
+      - link: 'https://www.nexusmods.com/skyrimspecialedition/mods/73441/'
+        name: 'Redcap the Riekling'
+    msg:
+      - <<: *patchProvided
+        subs: [ 'A Tale of Blood and Snow' ]
+        condition: 'active("dv01vampireclanwar.esm") and not active("dv01redcappatch.esp")'
+    clean:
+      # 1.4.20
+      - crc: 0x2CD40D2F
+        util: 'SSEEdit v4.1.5s'
+
   - name: 'Followers.esp'
     url: [ 'https://www.nexusmods.com/skyrimspecialedition/mods/10633/' ]
     dirty:
