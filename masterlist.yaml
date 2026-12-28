@@ -18447,6 +18447,9 @@ plugins:
         subs: [ 'Enhanced Lighting for ENB (ELE)' ]
         condition: 'active("ELE_SSE.esp")'
 
+  - name: 'Red Mountain Reworked - Map.esp'
+    group: *worldSettingsGroup
+
 ###### Items ######
   - name: 'AdditionalH(earthfireDolls|FDollsPassivesPatch)\.esp'
     url:
@@ -21196,6 +21199,12 @@ plugins:
       - <<: *patchProvided
         subs: [ 'Beyond Skyrim - Bruma SE' ]
         condition: 'active("BSHeartland.esm") and not active("BS Bruma Patch.esp")'
+
+  - name: 'Journey to Baan Malur.esp'
+    url: [ 'https://www.nexusmods.com/skyrimspecialedition/mods/114518/' ]
+    after:
+      - name: 'Red Mountain Reworked - Ashland Wilds.esp'
+        condition: 'is_master("Red Mountain Reworked - Ashland Wilds.esp")'
 
   - name: 'Maslea.esm'
     url:
