@@ -21322,6 +21322,23 @@ plugins:
         util: '[SSEEdit v4.0.3](https://www.nexusmods.com/skyrimspecialedition/mods/164/)'
         itm: 17
 
+  - name: 'Red Mountain Reworked - (Atmosphere|Volcanic FX)\.esp'
+    url:
+      - link: 'https://www.nexusmods.com/skyrimspecialedition/mods/206101/'
+        name: 'Red Mountain Reworked'
+    after:
+      - name: 'Red Mountain Reworked - Depths.esp'
+        condition: 'active("Red Mountain Reworked - West Gash Patch.esp")'
+
+  - name: 'Red Mountain Reworked - West Gash Patch.esp'
+    url:
+      - link: 'https://www.nexusmods.com/skyrimspecialedition/mods/206101/'
+        name: 'Red Mountain Reworked'
+    msg:
+      - type: warn
+        content: 'Check your loose file priorities. Let **West Gash LOD** overwrite **Red Mountain Reworked**, then let **West Gash Patch** overwrite both.'
+        condition: 'active("Red Mountain Reworked - West Gash Patch.esp") and (checksum("meshes/terrain/dlc2solstheimworld/objects/dlc2solstheimworld.4.12.-4.bto", D9F4E875) or checksum("meshes/terrain/dlc2solstheimworld/dlc2solstheimworld.4.36.-36.btr", D51A20EF) or checksum("meshes/terrain/dlc2solstheimworld/dlc2solstheimworld.4.36.-36.btr", 5A591427))'
+
   - name: 'StagPrinceBow.esp'
     url: [ 'https://www.patreon.com/posts/hunting-grounds-65785356/' ]
     dirty:
